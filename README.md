@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-[![Codacy Badge](https://app.codacy.com/project/badge/grade/PanoramicData.Extensions.DomainSpecificStaticFiles)](https://app.codacy.com/gh/panoramicdata/PanoramicData.Extensions.DomainSpecificStaticFiles/dashboard)
+[![Codacy Badge](https://app.codacy.com/project/badge/Grade/d1497465e79e498e8ddbe3c6413cfbff)](https://app.codacy.com/gh/panoramicdata/PanoramicData.Extensions.DomainSpecificStaticFiles/dashboard)
 
 # PanoramicData.Extensions.DomainSpecificStaticFiles
 
